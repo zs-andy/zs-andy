@@ -1,6 +1,6 @@
 <div align="left">
 
-PolyU freshman · Co-founder · Photographer · Bass player<br />Learning product, design, and agent engineering — building apps and tools across Apple platforms and the web.<br />Favorite show: <em>Severance</em> · Favorite band: <em>my little airport</em><br />Say hi anytime — always down to chat or build together.
+PolyU '30 · Founder · Photographer · Bass player<br />Exploring product, agent engineering, and AI systems — building apps, tools, and on-device inference across Apple platforms and the web.<br />Favorite show: <em>Severance</em> · Favorite band: <em>my little airport</em><br />Say hi anytime — always down to chat or build together.
 
 <p>
   <a href="https://open.spotify.com/user/31mix2lsown7l4ycqak56qbeq6yy"><img src="./assets/icons/spotify-color.svg" alt="" width="14" height="14" /> Spotify ↗</a> &nbsp;·&nbsp;
@@ -18,7 +18,7 @@ PolyU freshman · Co-founder · Photographer · Bass player<br />Learning produc
 
 ## Stack
 
-**Languages** &nbsp; <img src="./assets/icons/swift-color.svg" alt="" width="14" height="14" /> Swift · <img src="./assets/icons/kotlin-color.svg" alt="" width="14" height="14" /> Kotlin · <img src="./assets/icons/python-color.svg" alt="" width="14" height="14" /> Python · <img src="./assets/icons/typescript-color.svg" alt="" width="14" height="14" /> TypeScript<br />**Apps & Web** &nbsp; SwiftUI · React · Next.js · Supabase<br />**AI & Vision** &nbsp; MLX · PyTorch · OpenCV · MCP
+**Languages** &nbsp; <img src="./assets/icons/swift-color.svg" alt="" width="14" height="14" /> Swift · <img src="./assets/icons/cpp-color.svg" alt="" width="14" height="14" /> C++ · <img src="./assets/icons/python-color.svg" alt="" width="14" height="14" /> Python · <img src="./assets/icons/typescript-color.svg" alt="" width="14" height="14" /> TypeScript · <img src="./assets/icons/kotlin-color.svg" alt="" width="14" height="14" /> Kotlin<br />**Apps & Web** &nbsp; SwiftUI · React · Next.js · Supabase<br />**AI & Systems** &nbsp; MLX · PyTorch · ARM NEON · OpenCV · MCP
 
 ## Stats
 

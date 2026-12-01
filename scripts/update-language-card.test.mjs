@@ -138,10 +138,20 @@ test("public snapshots omit private repository names, links and raw responses", 
   assert.match(output.methodology, /equal weight/);
 });
 
+test("maps Linguist Cuda to CUDA label with dedicated palette color", () => {
+  const data = summarize([source({ Cuda: 100 })], "2026-12-01");
+  for (const [name, theme] of Object.entries(themes)) {
+    const svg = renderCard(data, theme, locales.en);
+    assert.ok(svg.includes(">CUDA<"), `${name} displays CUDA label`);
+    assert.ok(svg.includes(`fill="${theme.palette.Cuda}"`), `${name} uses Cuda palette color`);
+    assert.notEqual(theme.palette.Cuda, theme.fallback);
+  }
+});
+
 test("local icons preserve brand colors and scalable SVG geometry", async () => {
   const colors = {
     spotify: "#1DB954", linkedin: "#0A66C2", swift: "#F05138",
-    kotlin: "#7F52FF", python: "#3776AB", typescript: "#3178C6",
+    cpp: "#00599C", kotlin: "#7F52FF", python: "#3776AB", typescript: "#3178C6",
   };
   for (const [name, color] of Object.entries(colors)) {
     const svg = await readFile(new URL(`../assets/icons/${name}-color.svg`, import.meta.url), "utf8");
@@ -165,9 +175,9 @@ test("both READMEs preserve compact profile structure and valid local assets", a
     ]) assert.ok(md.includes('href="' + url + '"'), url);
     assert.doesNotMatch(md, /4fe-andy\.github\.io|youtube\.com|YouTube|Website|个人网站|instagram\.com|Instagram/);
     assert.doesNotMatch(md, /^# 4Fe_Andy$/m);
-    assert.equal((md.match(/assets\/icons\//g) ?? []).length, 7);
+    assert.equal((md.match(/assets\/icons\//g) ?? []).length, 8);
     assert.doesNotMatch(md, /cdn\.simpleicons\.org/);
-    assert.equal((md.match(/width="14" height="14"/g) ?? []).length, 7);
+    assert.equal((md.match(/width="14" height="14"/g) ?? []).length, 8);
     assert.doesNotMatch(md, /social-links\.svg|shields\.io|capsule-render|<table/);
     assert.doesNotMatch(md, /^<br\s*\/>$/m);
     for (const match of md.matchAll(/(?:src|srcset)="(\.\/[^\"]+)"/g)) {
@@ -175,7 +185,7 @@ test("both READMEs preserve compact profile structure and valid local assets", a
       if (match[1].includes("contribution-languages")) {
         assert.match(match[1], new RegExp("^\\./assets/" + assetPrefix.replaceAll("-", "\\-") + ""));
       } else {
-        assert.match(match[1], /^\.\/assets\/icons\/((spotify|linkedin|swift|kotlin|python|typescript)-color|x)\.svg$/);
+        assert.match(match[1], /^\.\/assets\/icons\/((spotify|linkedin|swift|cpp|kotlin|python|typescript)-color|x)\.svg$/);
       }
     }
     for (const match of md.matchAll(/href="#([^\"]+)"/g)) {

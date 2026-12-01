@@ -1,6 +1,6 @@
 <div align="left">
 
-PolyU 大一 · 联合创始人 · 摄影 · 贝斯手<br />在学产品、设计与 Agent 工程，边做 Apple 平台和 Web 上的应用与工具。<br />最喜欢的剧是《人生切割术》，最喜欢的乐队是 <em>my little airport</em>。<br />欢迎随时找我玩，也欢迎一起折腾点有意思的东西。
+PolyU '30 · 创始人 · 摄影 · 贝斯手<br />在学产品、Agent 工程与 AI 系统，边做 Apple 平台和 Web 上的应用、工具与端侧推理。<br />最喜欢的剧是《人生切割术》，最喜欢的乐队是 <em>my little airport</em>。<br />欢迎随时找我玩，也欢迎一起折腾点有意思的东西。
 
 <p>
   <a href="https://open.spotify.com/user/31mix2lsown7l4ycqak56qbeq6yy"><img src="./assets/icons/spotify-color.svg" alt="" width="14" height="14" /> Spotify ↗</a> &nbsp;·&nbsp;
@@ -18,7 +18,7 @@ PolyU 大一 · 联合创始人 · 摄影 · 贝斯手<br />在学产品、设�
 
 ## 技术栈
 
-**编程语言** &nbsp; <img src="./assets/icons/swift-color.svg" alt="" width="14" height="14" /> Swift · <img src="./assets/icons/kotlin-color.svg" alt="" width="14" height="14" /> Kotlin · <img src="./assets/icons/python-color.svg" alt="" width="14" height="14" /> Python · <img src="./assets/icons/typescript-color.svg" alt="" width="14" height="14" /> TypeScript<br />**应用与 Web** &nbsp; SwiftUI · React · Next.js · Supabase<br />**AI 与视觉** &nbsp; MLX · PyTorch · OpenCV · MCP
+**编程语言** &nbsp; <img src="./assets/icons/swift-color.svg" alt="" width="14" height="14" /> Swift · <img src="./assets/icons/cpp-color.svg" alt="" width="14" height="14" /> C++ · <img src="./assets/icons/python-color.svg" alt="" width="14" height="14" /> Python · <img src="./assets/icons/typescript-color.svg" alt="" width="14" height="14" /> TypeScript · <img src="./assets/icons/kotlin-color.svg" alt="" width="14" height="14" /> Kotlin<br />**应用与 Web** &nbsp; SwiftUI · React · Next.js · Supabase<br />**AI 与系统** &nbsp; MLX · PyTorch · ARM NEON · OpenCV · MCP
 
 ## 统计
 

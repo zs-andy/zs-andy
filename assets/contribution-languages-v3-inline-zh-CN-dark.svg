@@ -1,242 +1,278 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="261" viewBox="0 0 760 261" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="281" viewBox="0 0 760 281" role="img" aria-labelledby="title description">
   <title id="title">语言概览</title>
-  <desc id="description">包含我的提交的仓库语言分布. TypeScript 40.3%; Swift 27.0%; Python 8.8%; JavaScript 5.6%; HTML 5.1%; Jupyter Notebook 2.8%; CSS 2.4%; PL/pgSQL 2.2%; C++ 1.8%; Kotlin 1.4%; Shell 1.2%; Go 0.7%; Cuda 0.2%; C 0.1%; MDX 0.1%; Metal 0.1%; Dockerfile 0.1%; PowerShell 0.1%; Makefile 0.0%; CMake 0.0%; Ruby 0.0%; Astro 0.0%; Solidity 0.0%; Rust 0.0%; Objective-C 0.0%; Vue 0.0%; Batchfile 0.0%; Objective-C++ 0.0%; Svelte 0.0%; QML 0.0%; NSIS 0.0%; Nix 0.0%; Zig 0.0%; Lua 0.0%. 38 个仓库. 更新于 2026-11-27.</desc>
+  <desc id="description">包含我的提交的仓库语言分布. TypeScript 37.2%; Swift 24.9%; Python 10.9%; C++ 5.4%; JavaScript 5.2%; HTML 4.7%; Jupyter Notebook 2.6%; CSS 2.2%; PL/pgSQL 2.0%; Kotlin 1.4%; Shell 1.1%; C 1.0%; Go 0.7%; CUDA 0.2%; GLSL 0.1%; MDX 0.1%; Metal 0.1%; CMake 0.1%; Dockerfile 0.1%; PowerShell 0.0%; Assembly 0.0%; Makefile 0.0%; Objective-C++ 0.0%; Ruby 0.0%; Astro 0.0%; Solidity 0.0%; Rust 0.0%; Objective-C 0.0%; Java 0.0%; Vue 0.0%; Batchfile 0.0%; NASL 0.0%; Svelte 0.0%; QML 0.0%; Pawn 0.0%; SWIG 0.0%; NSIS 0.0%; Nix 0.0%; Zig 0.0%; Lua 0.0%. 41 个仓库. 更新于 2026-12-01.</desc>
   <defs>
     <clipPath id="ribbon-clip">
       <rect x="4" y="28" width="752" height="9" rx="4.5" />
     </clipPath>
   </defs>
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif">
-    <text x="4" y="15" font-size="12.5" font-variant-numeric="tabular-nums" fill="#9198A1"><tspan font-weight="600" fill="#F0F6FC">34</tspan> 种语言 · <tspan font-weight="600" fill="#F0F6FC">38</tspan> 个仓库</text>
-    <text x="756" y="15" text-anchor="end" font-size="12" font-variant-numeric="tabular-nums" fill="#6E7681">更新于 2026-11-27</text>
+    <text x="4" y="15" font-size="12.5" font-variant-numeric="tabular-nums" fill="#9198A1"><tspan font-weight="600" fill="#F0F6FC">40</tspan> 种语言 · <tspan font-weight="600" fill="#F0F6FC">41</tspan> 个仓库</text>
+    <text x="756" y="15" text-anchor="end" font-size="12" font-variant-numeric="tabular-nums" fill="#6E7681">更新于 2026-12-01</text>
     <g clip-path="url(#ribbon-clip)">
       <rect x="4" y="28" width="752" height="9" fill="#21262D" />
-      <rect x="4.00" y="28" width="300.92" height="9" fill="#58A6FF"><title>TypeScript 40.3%</title></rect>
-      <rect x="306.92" y="28" width="200.89" height="9" fill="#FF7B54"><title>Swift 27.0%</title></rect>
-      <rect x="509.81" y="28" width="64.50" height="9" fill="#38BDF8"><title>Python 8.8%</title></rect>
-      <rect x="576.31" y="28" width="40.19" height="9" fill="#EAB308"><title>JavaScript 5.6%</title></rect>
-      <rect x="618.49" y="28" width="35.98" height="9" fill="#FB7185"><title>HTML 5.1%</title></rect>
-      <rect x="656.48" y="28" width="18.89" height="9" fill="#FB923C"><title>Jupyter Notebook 2.8%</title></rect>
-      <rect x="677.37" y="28" width="16.06" height="9" fill="#2DD4BF"><title>CSS 2.4%</title></rect>
-      <rect x="695.43" y="28" width="14.59" height="9" fill="#818CF8"><title>PL/pgSQL 2.2%</title></rect>
-      <rect x="712.01" y="28" width="11.23" height="9" fill="#F472B6"><title>C++ 1.8%</title></rect>
-      <rect x="725.25" y="28" width="8.90" height="9" fill="#A78BFA"><title>Kotlin 1.4%</title></rect>
-      <rect x="736.15" y="28" width="6.80" height="9" fill="#4ADE80"><title>Shell 1.2%</title></rect>
-      <rect x="744.96" y="28" width="5.49" height="9" fill="#22D3EE"><title>Go 0.7%</title></rect>
-      <rect x="750.44" y="28" width="1.68" height="9" fill="#8B949E"><title>Cuda 0.2%</title></rect>
-      <rect x="752.13" y="28" width="0.79" height="9" fill="#94A3B8"><title>C 0.1%</title></rect>
-      <rect x="752.91" y="28" width="0.76" height="9" fill="#FBBF24"><title>MDX 0.1%</title></rect>
-      <rect x="753.67" y="28" width="0.62" height="9" fill="#CBD5E1"><title>Metal 0.1%</title></rect>
-      <rect x="754.29" y="28" width="0.40" height="9" fill="#38BDF8"><title>Dockerfile 0.1%</title></rect>
-      <rect x="754.69" y="28" width="0.40" height="9" fill="#60A5FA"><title>PowerShell 0.1%</title></rect>
-      <rect x="755.08" y="28" width="0.40" height="9" fill="#A3E635"><title>Makefile 0.0%</title></rect>
-      <rect x="755.39" y="28" width="0.40" height="9" fill="#34D399"><title>CMake 0.0%</title></rect>
-      <rect x="755.62" y="28" width="0.40" height="9" fill="#F87171"><title>Ruby 0.0%</title></rect>
-      <rect x="755.75" y="28" width="0.40" height="9" fill="#8B949E"><title>Astro 0.0%</title></rect>
-      <rect x="755.88" y="28" width="0.40" height="9" fill="#A5B4FC"><title>Solidity 0.0%</title></rect>
-      <rect x="755.93" y="28" width="0.40" height="9" fill="#FB923C"><title>Rust 0.0%</title></rect>
-      <rect x="755.96" y="28" width="0.40" height="9" fill="#7DD3FC"><title>Objective-C 0.0%</title></rect>
-      <rect x="755.98" y="28" width="0.40" height="9" fill="#8B949E"><title>Vue 0.0%</title></rect>
+      <rect x="4.00" y="28" width="278.01" height="9" fill="#58A6FF"><title>TypeScript 37.2%</title></rect>
+      <rect x="284.01" y="28" width="185.35" height="9" fill="#FF7B54"><title>Swift 24.9%</title></rect>
+      <rect x="471.36" y="28" width="79.66" height="9" fill="#38BDF8"><title>Python 10.9%</title></rect>
+      <rect x="553.02" y="28" width="38.28" height="9" fill="#F472B6"><title>C++ 5.4%</title></rect>
+      <rect x="593.30" y="28" width="36.86" height="9" fill="#EAB308"><title>JavaScript 5.2%</title></rect>
+      <rect x="632.16" y="28" width="33.06" height="9" fill="#FB7185"><title>HTML 4.7%</title></rect>
+      <rect x="667.22" y="28" width="17.28" height="9" fill="#FB923C"><title>Jupyter Notebook 2.6%</title></rect>
+      <rect x="686.50" y="28" width="14.68" height="9" fill="#2DD4BF"><title>CSS 2.2%</title></rect>
+      <rect x="703.18" y="28" width="13.31" height="9" fill="#818CF8"><title>PL/pgSQL 2.0%</title></rect>
+      <rect x="718.49" y="28" width="8.43" height="9" fill="#A78BFA"><title>Kotlin 1.4%</title></rect>
+      <rect x="728.92" y="28" width="6.21" height="9" fill="#4ADE80"><title>Shell 1.1%</title></rect>
+      <rect x="737.13" y="28" width="5.59" height="9" fill="#94A3B8"><title>C 1.0%</title></rect>
+      <rect x="744.72" y="28" width="5.06" height="9" fill="#22D3EE"><title>Go 0.7%</title></rect>
+      <rect x="749.78" y="28" width="1.76" height="9" fill="#4ADE80"><title>CUDA 0.2%</title></rect>
+      <rect x="751.54" y="28" width="0.92" height="9" fill="#818CF8"><title>GLSL 0.1%</title></rect>
+      <rect x="752.46" y="28" width="0.69" height="9" fill="#FBBF24"><title>MDX 0.1%</title></rect>
+      <rect x="753.15" y="28" width="0.60" height="9" fill="#CBD5E1"><title>Metal 0.1%</title></rect>
+      <rect x="753.75" y="28" width="0.40" height="9" fill="#34D399"><title>CMake 0.1%</title></rect>
+      <rect x="754.15" y="28" width="0.40" height="9" fill="#38BDF8"><title>Dockerfile 0.1%</title></rect>
+      <rect x="754.52" y="28" width="0.40" height="9" fill="#60A5FA"><title>PowerShell 0.0%</title></rect>
+      <rect x="754.88" y="28" width="0.40" height="9" fill="#F59E0B"><title>Assembly 0.0%</title></rect>
+      <rect x="755.19" y="28" width="0.40" height="9" fill="#A3E635"><title>Makefile 0.0%</title></rect>
+      <rect x="755.47" y="28" width="0.40" height="9" fill="#C084FC"><title>Objective-C++ 0.0%</title></rect>
+      <rect x="755.63" y="28" width="0.40" height="9" fill="#F87171"><title>Ruby 0.0%</title></rect>
+      <rect x="755.75" y="28" width="0.40" height="9" fill="#FB923C"><title>Astro 0.0%</title></rect>
+      <rect x="755.87" y="28" width="0.40" height="9" fill="#A5B4FC"><title>Solidity 0.0%</title></rect>
+      <rect x="755.92" y="28" width="0.40" height="9" fill="#FB923C"><title>Rust 0.0%</title></rect>
+      <rect x="755.94" y="28" width="0.40" height="9" fill="#7DD3FC"><title>Objective-C 0.0%</title></rect>
+      <rect x="755.97" y="28" width="0.40" height="9" fill="#FBBF24"><title>Java 0.0%</title></rect>
+      <rect x="755.98" y="28" width="0.40" height="9" fill="#34D399"><title>Vue 0.0%</title></rect>
       <rect x="755.99" y="28" width="0.40" height="9" fill="#BEF264"><title>Batchfile 0.0%</title></rect>
-      <rect x="755.99" y="28" width="0.40" height="9" fill="#C084FC"><title>Objective-C++ 0.0%</title></rect>
-      <rect x="755.99" y="28" width="0.40" height="9" fill="#8B949E"><title>Svelte 0.0%</title></rect>
+      <rect x="755.99" y="28" width="0.40" height="9" fill="#8B949E"><title>NASL 0.0%</title></rect>
+      <rect x="755.99" y="28" width="0.40" height="9" fill="#F87171"><title>Svelte 0.0%</title></rect>
       <rect x="756.00" y="28" width="0.40" height="9" fill="#8B949E"><title>QML 0.0%</title></rect>
+      <rect x="756.00" y="28" width="0.40" height="9" fill="#8B949E"><title>Pawn 0.0%</title></rect>
+      <rect x="756.00" y="28" width="0.40" height="9" fill="#8B949E"><title>SWIG 0.0%</title></rect>
       <rect x="756.00" y="28" width="0.40" height="9" fill="#8B949E"><title>NSIS 0.0%</title></rect>
-      <rect x="756.00" y="28" width="0.40" height="9" fill="#8B949E"><title>Nix 0.0%</title></rect>
-      <rect x="756.00" y="28" width="0.40" height="9" fill="#8B949E"><title>Zig 0.0%</title></rect>
-      <rect x="756.00" y="28" width="0.40" height="9" fill="#8B949E"><title>Lua 0.0%</title></rect>
+      <rect x="756.00" y="28" width="0.40" height="9" fill="#93C5FD"><title>Nix 0.0%</title></rect>
+      <rect x="756.00" y="28" width="0.40" height="9" fill="#FACC15"><title>Zig 0.0%</title></rect>
+      <rect x="756.00" y="28" width="0.40" height="9" fill="#60A5FA"><title>Lua 0.0%</title></rect>
     </g>
     <g data-language="TypeScript">
       <rect x="4.0" y="58.5" width="8" height="8" rx="2.5" fill="#58A6FF" />
       <text x="20.0" y="67.0" font-size="13.5" font-weight="500" fill="#F0F6FC">TypeScript</text>
-      <text x="360.0" y="67.0" text-anchor="end" font-size="13" font-weight="500" font-variant-numeric="tabular-nums" fill="#F0F6FC">40.3%</text>
+      <text x="360.0" y="67.0" text-anchor="end" font-size="13" font-weight="500" font-variant-numeric="tabular-nums" fill="#F0F6FC">37.2%</text>
       <rect x="4.0" y="77.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
       <rect x="4.0" y="77.3" width="356.00" height="2" rx="1" fill="#58A6FF" opacity="0.95" />
     </g>
     <g data-language="Swift">
       <rect x="4.0" y="90.5" width="8" height="8" rx="2.5" fill="#FF7B54" />
       <text x="20.0" y="99.0" font-size="13.5" font-weight="500" fill="#F0F6FC">Swift</text>
-      <text x="360.0" y="99.0" text-anchor="end" font-size="13" font-weight="500" font-variant-numeric="tabular-nums" fill="#F0F6FC">27.0%</text>
+      <text x="360.0" y="99.0" text-anchor="end" font-size="13" font-weight="500" font-variant-numeric="tabular-nums" fill="#F0F6FC">24.9%</text>
       <rect x="4.0" y="109.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
-      <rect x="4.0" y="109.3" width="238.44" height="2" rx="1" fill="#FF7B54" opacity="0.95" />
+      <rect x="4.0" y="109.3" width="238.19" height="2" rx="1" fill="#FF7B54" opacity="0.95" />
     </g>
     <g data-language="Python">
       <rect x="4.0" y="122.5" width="8" height="8" rx="2.5" fill="#38BDF8" />
       <text x="20.0" y="131.0" font-size="13.5" font-weight="400" fill="#F0F6FC">Python</text>
-      <text x="360.0" y="131.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">8.8%</text>
+      <text x="360.0" y="131.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">10.9%</text>
       <rect x="4.0" y="141.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
-      <rect x="4.0" y="141.3" width="78.15" height="2" rx="1" fill="#38BDF8" opacity="0.78" />
-    </g>
-    <g data-language="JavaScript">
-      <rect x="4.0" y="154.5" width="8" height="8" rx="2.5" fill="#EAB308" />
-      <text x="20.0" y="163.0" font-size="13.5" font-weight="400" fill="#F0F6FC">JavaScript</text>
-      <text x="360.0" y="163.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">5.6%</text>
-      <rect x="4.0" y="173.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
-      <rect x="4.0" y="173.3" width="49.58" height="2" rx="1" fill="#EAB308" opacity="0.78" />
-    </g>
-    <g data-language="HTML">
-      <rect x="4.0" y="186.5" width="8" height="8" rx="2.5" fill="#FB7185" />
-      <text x="20.0" y="195.0" font-size="13.5" font-weight="400" fill="#F0F6FC">HTML</text>
-      <text x="360.0" y="195.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">5.1%</text>
-      <rect x="4.0" y="205.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
-      <rect x="4.0" y="205.3" width="44.64" height="2" rx="1" fill="#FB7185" opacity="0.78" />
-    </g>
-    <g data-language="Jupyter Notebook">
-      <rect x="400.0" y="58.5" width="8" height="8" rx="2.5" fill="#FB923C" />
-      <text x="416.0" y="67.0" font-size="13.5" font-weight="400" fill="#F0F6FC">Jupyter Notebook</text>
-      <text x="756.0" y="67.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">2.8%</text>
-      <rect x="400.0" y="77.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
-      <rect x="400.0" y="77.3" width="24.55" height="2" rx="1" fill="#FB923C" opacity="0.78" />
-    </g>
-    <g data-language="CSS">
-      <rect x="400.0" y="90.5" width="8" height="8" rx="2.5" fill="#2DD4BF" />
-      <text x="416.0" y="99.0" font-size="13.5" font-weight="400" fill="#F0F6FC">CSS</text>
-      <text x="756.0" y="99.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">2.4%</text>
-      <rect x="400.0" y="109.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
-      <rect x="400.0" y="109.3" width="21.23" height="2" rx="1" fill="#2DD4BF" opacity="0.78" />
-    </g>
-    <g data-language="PLpgSQL">
-      <rect x="400.0" y="122.5" width="8" height="8" rx="2.5" fill="#818CF8" />
-      <text x="416.0" y="131.0" font-size="13.5" font-weight="400" fill="#F0F6FC">PL/pgSQL</text>
-      <text x="756.0" y="131.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">2.2%</text>
-      <rect x="400.0" y="141.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
-      <rect x="400.0" y="141.3" width="19.49" height="2" rx="1" fill="#818CF8" opacity="0.78" />
+      <rect x="4.0" y="141.3" width="103.82" height="2" rx="1" fill="#38BDF8" opacity="0.78" />
     </g>
     <g data-language="C++">
-      <rect x="400.0" y="154.5" width="8" height="8" rx="2.5" fill="#F472B6" />
-      <text x="416.0" y="163.0" font-size="13.5" font-weight="400" fill="#F0F6FC">C++</text>
-      <text x="756.0" y="163.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">1.8%</text>
+      <rect x="4.0" y="154.5" width="8" height="8" rx="2.5" fill="#F472B6" />
+      <text x="20.0" y="163.0" font-size="13.5" font-weight="400" fill="#F0F6FC">C++</text>
+      <text x="360.0" y="163.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">5.4%</text>
+      <rect x="4.0" y="173.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
+      <rect x="4.0" y="173.3" width="51.21" height="2" rx="1" fill="#F472B6" opacity="0.78" />
+    </g>
+    <g data-language="JavaScript">
+      <rect x="4.0" y="186.5" width="8" height="8" rx="2.5" fill="#EAB308" />
+      <text x="20.0" y="195.0" font-size="13.5" font-weight="400" fill="#F0F6FC">JavaScript</text>
+      <text x="360.0" y="195.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">5.2%</text>
+      <rect x="4.0" y="205.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
+      <rect x="4.0" y="205.3" width="49.40" height="2" rx="1" fill="#EAB308" opacity="0.78" />
+    </g>
+    <g data-language="HTML">
+      <rect x="400.0" y="58.5" width="8" height="8" rx="2.5" fill="#FB7185" />
+      <text x="416.0" y="67.0" font-size="13.5" font-weight="400" fill="#F0F6FC">HTML</text>
+      <text x="756.0" y="67.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">4.7%</text>
+      <rect x="400.0" y="77.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
+      <rect x="400.0" y="77.3" width="44.58" height="2" rx="1" fill="#FB7185" opacity="0.78" />
+    </g>
+    <g data-language="Jupyter Notebook">
+      <rect x="400.0" y="90.5" width="8" height="8" rx="2.5" fill="#FB923C" />
+      <text x="416.0" y="99.0" font-size="13.5" font-weight="400" fill="#F0F6FC">Jupyter Notebook</text>
+      <text x="756.0" y="99.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">2.6%</text>
+      <rect x="400.0" y="109.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
+      <rect x="400.0" y="109.3" width="24.51" height="2" rx="1" fill="#FB923C" opacity="0.78" />
+    </g>
+    <g data-language="CSS">
+      <rect x="400.0" y="122.5" width="8" height="8" rx="2.5" fill="#2DD4BF" />
+      <text x="416.0" y="131.0" font-size="13.5" font-weight="400" fill="#F0F6FC">CSS</text>
+      <text x="756.0" y="131.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">2.2%</text>
+      <rect x="400.0" y="141.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
+      <rect x="400.0" y="141.3" width="21.20" height="2" rx="1" fill="#2DD4BF" opacity="0.78" />
+    </g>
+    <g data-language="PLpgSQL">
+      <rect x="400.0" y="154.5" width="8" height="8" rx="2.5" fill="#818CF8" />
+      <text x="416.0" y="163.0" font-size="13.5" font-weight="400" fill="#F0F6FC">PL/pgSQL</text>
+      <text x="756.0" y="163.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">2.0%</text>
       <rect x="400.0" y="173.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
-      <rect x="400.0" y="173.3" width="15.55" height="2" rx="1" fill="#F472B6" opacity="0.78" />
+      <rect x="400.0" y="173.3" width="19.46" height="2" rx="1" fill="#818CF8" opacity="0.78" />
     </g>
     <g data-language="Kotlin">
       <rect x="400.0" y="186.5" width="8" height="8" rx="2.5" fill="#A78BFA" />
       <text x="416.0" y="195.0" font-size="13.5" font-weight="400" fill="#F0F6FC">Kotlin</text>
       <text x="756.0" y="195.0" text-anchor="end" font-size="13" font-weight="400" font-variant-numeric="tabular-nums" fill="#9198A1">1.4%</text>
       <rect x="400.0" y="205.5" width="356.0" height="1.5" rx="0.75" fill="#21262D" />
-      <rect x="400.0" y="205.3" width="12.82" height="2" rx="1" fill="#A78BFA" opacity="0.78" />
+      <rect x="400.0" y="205.3" width="13.26" height="2" rx="1" fill="#A78BFA" opacity="0.78" />
     </g>
 
 
     <g data-language="Shell">
-      <title>Shell 1.2%</title>
+      <title>Shell 1.1%</title>
       <rect x="4.0" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#4ADE80" />
       <text x="14.0" y="229.0" font-size="12" fill="#9198A1">Shell</text>
     </g>
+    <g data-language="C">
+      <title>C 1.0%</title>
+      <rect x="59.8" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#94A3B8" />
+      <text x="69.8" y="229.0" font-size="12" fill="#9198A1">C</text>
+    </g>
     <g data-language="Go">
       <title>Go 0.7%</title>
-      <rect x="59.8" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#22D3EE" />
-      <text x="69.8" y="229.0" font-size="12" fill="#9198A1">Go</text>
+      <rect x="93.9" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#22D3EE" />
+      <text x="103.9" y="229.0" font-size="12" fill="#9198A1">Go</text>
     </g>
     <g data-language="Cuda">
-      <title>Cuda 0.2%</title>
-      <rect x="100.6" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
-      <text x="110.6" y="229.0" font-size="12" fill="#9198A1">Cuda</text>
+      <title>CUDA 0.2%</title>
+      <rect x="134.8" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#4ADE80" />
+      <text x="144.8" y="229.0" font-size="12" fill="#9198A1">CUDA</text>
     </g>
-    <g data-language="C">
-      <title>C 0.1%</title>
-      <rect x="155.0" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#94A3B8" />
-      <text x="165.0" y="229.0" font-size="12" fill="#9198A1">C</text>
+    <g data-language="GLSL">
+      <title>GLSL 0.1%</title>
+      <rect x="193.4" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#818CF8" />
+      <text x="203.4" y="229.0" font-size="12" fill="#9198A1">GLSL</text>
     </g>
     <g data-language="MDX">
       <title>MDX 0.1%</title>
-      <rect x="189.1" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#FBBF24" />
-      <text x="199.1" y="229.0" font-size="12" fill="#9198A1">MDX</text>
+      <rect x="252.1" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#FBBF24" />
+      <text x="262.1" y="229.0" font-size="12" fill="#9198A1">MDX</text>
     </g>
     <g data-language="Metal">
       <title>Metal 0.1%</title>
-      <rect x="241.5" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#CBD5E1" />
-      <text x="251.5" y="229.0" font-size="12" fill="#9198A1">Metal</text>
+      <rect x="304.5" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#CBD5E1" />
+      <text x="314.5" y="229.0" font-size="12" fill="#9198A1">Metal</text>
+    </g>
+    <g data-language="CMake">
+      <title>CMake 0.1%</title>
+      <rect x="363.4" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#34D399" />
+      <text x="373.4" y="229.0" font-size="12" fill="#9198A1">CMake</text>
     </g>
     <g data-language="Dockerfile">
       <title>Dockerfile 0.1%</title>
-      <rect x="300.4" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#38BDF8" />
-      <text x="310.4" y="229.0" font-size="12" fill="#9198A1">Dockerfile</text>
+      <rect x="427.8" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#38BDF8" />
+      <text x="437.8" y="229.0" font-size="12" fill="#9198A1">Dockerfile</text>
     </g>
     <g data-language="PowerShell">
-      <title>PowerShell 0.1%</title>
-      <rect x="386.9" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#60A5FA" />
-      <text x="396.9" y="229.0" font-size="12" fill="#9198A1">PowerShell</text>
+      <title>PowerShell 0.0%</title>
+      <rect x="514.2" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#60A5FA" />
+      <text x="524.2" y="229.0" font-size="12" fill="#9198A1">PowerShell</text>
+    </g>
+    <g data-language="Assembly">
+      <title>Assembly 0.0%</title>
+      <rect x="607.0" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#F59E0B" />
+      <text x="617.0" y="229.0" font-size="12" fill="#9198A1">Assembly</text>
     </g>
     <g data-language="Makefile">
       <title>Makefile 0.0%</title>
-      <rect x="479.6" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#A3E635" />
-      <text x="489.6" y="229.0" font-size="12" fill="#9198A1">Makefile</text>
-    </g>
-    <g data-language="CMake">
-      <title>CMake 0.0%</title>
-      <rect x="556.0" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#34D399" />
-      <text x="566.0" y="229.0" font-size="12" fill="#9198A1">CMake</text>
-    </g>
-    <g data-language="Ruby">
-      <title>Ruby 0.0%</title>
-      <rect x="620.4" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#F87171" />
-      <text x="630.4" y="229.0" font-size="12" fill="#9198A1">Ruby</text>
-    </g>
-    <g data-language="Astro">
-      <title>Astro 0.0%</title>
-      <rect x="674.7" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
-      <text x="684.7" y="229.0" font-size="12" fill="#9198A1">Astro</text>
-    </g>
-    <g data-language="Solidity">
-      <title>Solidity 0.0%</title>
-      <rect x="4.0" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#A5B4FC" />
-      <text x="14.0" y="249.0" font-size="12" fill="#9198A1">Solidity</text>
-    </g>
-    <g data-language="Rust">
-      <title>Rust 0.0%</title>
-      <rect x="75.8" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#FB923C" />
-      <text x="85.8" y="249.0" font-size="12" fill="#9198A1">Rust</text>
-    </g>
-    <g data-language="Objective-C">
-      <title>Objective-C 0.0%</title>
-      <rect x="128.7" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#7DD3FC" />
-      <text x="138.7" y="249.0" font-size="12" fill="#9198A1">Objective-C</text>
-    </g>
-    <g data-language="Vue">
-      <title>Vue 0.0%</title>
-      <rect x="223.4" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
-      <text x="233.4" y="249.0" font-size="12" fill="#9198A1">Vue</text>
-    </g>
-    <g data-language="Batchfile">
-      <title>Batchfile 0.0%</title>
-      <rect x="271.0" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#BEF264" />
-      <text x="281.0" y="249.0" font-size="12" fill="#9198A1">Batchfile</text>
+      <rect x="688.9" y="222.5" width="5.5" height="5.5" rx="1.75" fill="#A3E635" />
+      <text x="698.9" y="229.0" font-size="12" fill="#9198A1">Makefile</text>
     </g>
     <g data-language="Objective-C++">
       <title>Objective-C++ 0.0%</title>
-      <rect x="350.7" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#C084FC" />
-      <text x="360.7" y="249.0" font-size="12" fill="#9198A1">Objective-C++</text>
+      <rect x="4.0" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#C084FC" />
+      <text x="14.0" y="249.0" font-size="12" fill="#9198A1">Objective-C++</text>
+    </g>
+    <g data-language="Ruby">
+      <title>Ruby 0.0%</title>
+      <rect x="112.1" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#F87171" />
+      <text x="122.1" y="249.0" font-size="12" fill="#9198A1">Ruby</text>
+    </g>
+    <g data-language="Astro">
+      <title>Astro 0.0%</title>
+      <rect x="166.4" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#FB923C" />
+      <text x="176.4" y="249.0" font-size="12" fill="#9198A1">Astro</text>
+    </g>
+    <g data-language="Solidity">
+      <title>Solidity 0.0%</title>
+      <rect x="224.6" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#A5B4FC" />
+      <text x="234.6" y="249.0" font-size="12" fill="#9198A1">Solidity</text>
+    </g>
+    <g data-language="Rust">
+      <title>Rust 0.0%</title>
+      <rect x="296.4" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#FB923C" />
+      <text x="306.4" y="249.0" font-size="12" fill="#9198A1">Rust</text>
+    </g>
+    <g data-language="Objective-C">
+      <title>Objective-C 0.0%</title>
+      <rect x="349.3" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#7DD3FC" />
+      <text x="359.3" y="249.0" font-size="12" fill="#9198A1">Objective-C</text>
+    </g>
+    <g data-language="Java">
+      <title>Java 0.0%</title>
+      <rect x="443.9" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#FBBF24" />
+      <text x="453.9" y="249.0" font-size="12" fill="#9198A1">Java</text>
+    </g>
+    <g data-language="Vue">
+      <title>Vue 0.0%</title>
+      <rect x="498.2" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#34D399" />
+      <text x="508.2" y="249.0" font-size="12" fill="#9198A1">Vue</text>
+    </g>
+    <g data-language="Batchfile">
+      <title>Batchfile 0.0%</title>
+      <rect x="545.8" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#BEF264" />
+      <text x="555.8" y="249.0" font-size="12" fill="#9198A1">Batchfile</text>
+    </g>
+    <g data-language="NASL">
+      <title>NASL 0.0%</title>
+      <rect x="625.6" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
+      <text x="635.6" y="249.0" font-size="12" fill="#9198A1">NASL</text>
     </g>
     <g data-language="Svelte">
       <title>Svelte 0.0%</title>
-      <rect x="458.8" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
-      <text x="468.8" y="249.0" font-size="12" fill="#9198A1">Svelte</text>
+      <rect x="684.2" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#F87171" />
+      <text x="694.2" y="249.0" font-size="12" fill="#9198A1">Svelte</text>
     </g>
     <g data-language="QML">
       <title>QML 0.0%</title>
-      <rect x="522.5" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
-      <text x="532.5" y="249.0" font-size="12" fill="#9198A1">QML</text>
+      <rect x="4.0" y="262.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
+      <text x="14.0" y="269.0" font-size="12" fill="#9198A1">QML</text>
+    </g>
+    <g data-language="Pawn">
+      <title>Pawn 0.0%</title>
+      <rect x="56.4" y="262.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
+      <text x="66.4" y="269.0" font-size="12" fill="#9198A1">Pawn</text>
+    </g>
+    <g data-language="SWIG">
+      <title>SWIG 0.0%</title>
+      <rect x="114.1" y="262.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
+      <text x="124.1" y="269.0" font-size="12" fill="#9198A1">SWIG</text>
     </g>
     <g data-language="NSIS">
       <title>NSIS 0.0%</title>
-      <rect x="574.9" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
-      <text x="584.9" y="249.0" font-size="12" fill="#9198A1">NSIS</text>
+      <rect x="170.6" y="262.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
+      <text x="180.6" y="269.0" font-size="12" fill="#9198A1">NSIS</text>
     </g>
     <g data-language="Nix">
       <title>Nix 0.0%</title>
-      <rect x="629.4" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
-      <text x="639.4" y="249.0" font-size="12" fill="#9198A1">Nix</text>
+      <rect x="225.1" y="262.5" width="5.5" height="5.5" rx="1.75" fill="#93C5FD" />
+      <text x="235.1" y="269.0" font-size="12" fill="#9198A1">Nix</text>
     </g>
     <g data-language="Zig">
       <title>Zig 0.0%</title>
-      <rect x="674.4" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
-      <text x="684.4" y="249.0" font-size="12" fill="#9198A1">Zig</text>
+      <rect x="270.1" y="262.5" width="5.5" height="5.5" rx="1.75" fill="#FACC15" />
+      <text x="280.1" y="269.0" font-size="12" fill="#9198A1">Zig</text>
     </g>
     <g data-language="Lua">
       <title>Lua 0.0%</title>
-      <rect x="719.4" y="242.5" width="5.5" height="5.5" rx="1.75" fill="#8B949E" />
-      <text x="729.4" y="249.0" font-size="12" fill="#9198A1">Lua</text>
+      <rect x="315.0" y="262.5" width="5.5" height="5.5" rx="1.75" fill="#60A5FA" />
+      <text x="325.0" y="269.0" font-size="12" fill="#9198A1">Lua</text>
     </g>
   </g>
 </svg>
